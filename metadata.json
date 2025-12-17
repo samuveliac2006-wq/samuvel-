@@ -1,0 +1,5 @@
+{
+  "name": "Copy of PhishGuard AI",
+  "description": "A comprehensive phishing detection dashboard demonstrating machine learning concepts for URL analysis. Features real-time feature extraction, model performance visualization, and Gemini-powered security assessments.",
+  "requestFramePermissions": []
+}
